@@ -7,7 +7,9 @@
 </head>
 <body>
    <?php
+   $nome="Franciele Santana";
 echo "Hoje é  dia".date("dd/mm/yyyy")."e agora sâo". date("hh:ii:ss");
+echo <h1> Meu nome é:$nome </h1>";
 ?>
 </body>
 </html>
