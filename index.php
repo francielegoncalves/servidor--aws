@@ -8,8 +8,10 @@
 <body>
    <?php
    $nome="Franciele Santana";
+   $idade="28";
 echo "Hoje é  dia".date("dd/mm/yyyy")."e agora sâo". date("hh:ii:ss");
-echo <h1> Meu nome é:$nome </h1>";
+echo "<h1> Meu nome é:$nome </h1>";
+echo "<h1>minha idade : $idade </h1>"
 ?>
 </body>
 </html>
